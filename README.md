@@ -1,8 +1,8 @@
-# KeyQuest
+# Quest Typers
 
 A typing adventure for kids, for Mac. This page holds only the finished app.
 
-**[Download the newest version](https://github.com/n30glitch/keyquest-releases/releases/latest)**: get `KeyQuest.zip`, unzip it, and drag KeyQuest into your Applications folder, replacing any older KeyQuest there. If you also have an app called "KeyQuest 2P", leave it: the first time KeyQuest opens, it keeps the saved progress and offers to move the old app to the Trash. After that, the game offers new versions by itself when it opens.
+**[Download the newest version](https://github.com/n30glitch/quest-typers-releases/releases/latest)**: get `Quest-Typers.zip`, unzip it, drag Quest Typers into your Applications folder and open it. It keeps the saved progress from an older copy of the game and offers to move that copy to the Trash. After that, the game offers new versions by itself when it opens.
 
 The first time you open it, macOS may say it cannot check the app. Go to System Settings > Privacy & Security and choose **Open Anyway**.
 
